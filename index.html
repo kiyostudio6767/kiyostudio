@@ -1,71 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="KI-YO Studio — Film Production and Video Editing in Nepal.">
-<meta name="theme-color" content="#090909">
-<title>KI-YO Studio | Film Production & Video Editing</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KI-YO Studio — photography, video editing, drone cinematography and film production.">
+<title>KI-YO Studio | Creative Production House</title>
 <style>
-:root{--bg:#080808;--gold:#d8ad55;--gold2:#f4d58e;--muted:#b8b1a5;--panel:#131313}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f8f5ee;font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#080808ed;border-bottom:1px solid #3a2d17;backdrop-filter:blur(12px)}
-.top{font-size:12px;color:#ddd;border-bottom:1px solid #302719}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}.top a:hover,.links a:hover{color:var(--gold)}
-.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;font-size:22px}.brand img{width:48px;height:48px}.brand span{color:var(--gold)}.links{display:flex;gap:26px;font-size:12px;text-transform:uppercase;letter-spacing:1px}.menu{display:none;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px}
-.hero{min-height:640px;display:flex;align-items:center;background:linear-gradient(90deg,#050505f2 0%,#050505b8 48%,#05050545 100%),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2000&q=85') center/cover}
-.hero-content{padding:95px 0;max-width:720px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}.hero h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-3px;margin:18px 0}.gold{color:var(--gold)}.hero p{font-size:18px;color:#ddd6c9;max-width:570px}.btn{display:inline-block;padding:14px 23px;border:1px solid var(--gold);font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:bold;margin:12px 10px 0 0}.btn.primary{background:var(--gold);color:#100d07}.btn:hover{background:var(--gold2);color:#111}
-section{padding:88px 0}.head{max-width:660px;margin-bottom:38px}.head h2{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:10px 0}.head p,.copy p{color:var(--muted)}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-img{min-height:350px;background:url('https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid #4b3a1b}.services{background:#101010}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:28px;background:var(--panel);border:1px solid #332a1b}.card small{color:var(--gold);letter-spacing:2px}.card h3{font-size:22px;margin:16px 0 8px}.card p{color:var(--muted);font-size:14px}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{height:260px;position:relative;overflow:hidden}.project img{width:100%;height:100%;object-fit:cover;filter:brightness(.7);transition:.3s}.project:hover img{transform:scale(1.06);filter:brightness(.95)}.project b{position:absolute;left:18px;bottom:16px}.project b small{display:block;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
-.cta{text-align:center;background:linear-gradient(#000b,#000c),url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1800&q=85') center/cover}.cta .head{margin:0 auto 22px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:45px}.detail{margin:20px 0}.detail small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:2px}.socials{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}.socials a{border:1px solid #514126;padding:9px 13px;font-size:13px}.socials a:hover{border-color:var(--gold);color:var(--gold)}
-form{display:grid;gap:12px}input,textarea{background:#141414;border:1px solid #413520;color:#fff;padding:14px;font:inherit;width:100%}textarea{min-height:125px}button{cursor:pointer}
-footer{border-top:1px solid #352b1b;padding:25px 0;color:#aaa;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:var(--gold);letter-spacing:2px}
-@media(max-width:760px){.top .wrap{justify-content:center}.menu{display:block}.links{display:none;position:absolute;top:110px;left:0;right:0;background:#080808;padding:22px 5%;flex-direction:column}.links.open{display:flex}.about,.contact{grid-template-columns:1fr}.cards,.projects{grid-template-columns:1fr}.hero{min-height:560px}.hero-content{padding:70px 0}.project{height:230px}section{padding:68px 0}}
+:root{--bg:#080808;--panel:#121212;--gold:#d6ad55;--muted:#b9b4a8;--white:#f7f4ed}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080808ed;border-bottom:1px solid #302719;backdrop-filter:blur(12px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{font-size:1.35rem;font-weight:900;letter-spacing:2px;color:var(--gold)}.brand small{display:block;color:#ddd;font-size:.58rem;letter-spacing:4px;font-weight:500}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:#eee}nav a:hover,.gold{color:var(--gold)}
+.hero{min-height:75vh;display:grid;place-items:center;text-align:center;background:linear-gradient(#0009,#000b),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-inner{padding:90px 0}.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:.8rem}.hero h1{font-size:clamp(2.5rem,7vw,5.8rem);line-height:1.03;margin:18px 0}.hero p{max-width:680px;margin:0 auto 28px;color:#eee;font-size:1.08rem}
+.btn{display:inline-block;background:var(--gold);color:#090909;padding:12px 22px;border-radius:3px;font-weight:800;margin:5px}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:6px 0}.section-head p{color:var(--muted);max-width:680px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:var(--panel);border:1px solid #302719;border-radius:8px;overflow:hidden}.card img{width:100%;height:180px;object-fit:cover;display:block}.card .pad{padding:18px}.card h3{margin:0 0 8px;color:var(--gold)}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.about img{width:100%;border-radius:8px;max-height:390px;object-fit:cover}.about p{color:var(--muted)}
+.band{background:#111;border-top:1px solid #33291a;border-bottom:1px solid #33291a}.equipment-note{text-align:center;color:var(--muted);margin-top:22px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact-box{background:var(--panel);border:1px solid #302719;border-radius:8px;padding:22px}label{display:block;margin:12px 0 5px;color:#eee}input,textarea,select{width:100%;padding:12px;background:#080808;color:white;border:1px solid #51432b;border-radius:4px;font:inherit}textarea{min-height:120px;resize:vertical}button{border:0;cursor:pointer;font:inherit}.small{font-size:.85rem;color:var(--muted)}footer{padding:28px 0;border-top:1px solid #302719;text-align:center;color:var(--muted)}
+@media(max-width:720px){nav{align-items:flex-start;flex-direction:column}nav .links{gap:12px}.about,.contact-grid{grid-template-columns:1fr}.hero{min-height:65vh}section{padding:55px 0}}
 </style>
 </head>
 <body>
-<header>
-<div class="top"><div class="wrap">
-<span>☎ <a href="tel:+9779823667891">+977 982-3667891</a> &nbsp;|&nbsp; <a href="tel:+9779713167267">+977 9713167267</a></span>
-<span>✉ <a href="mailto:kiyostudio6767@gmail.com">kiyostudio6767@gmail.com</a></span>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">KI-YO STUDIO<small>CREATE • CAPTURE • INSPIRE</small></a>
+<div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#equipment">Equipment</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap hero-inner">
+<div class="eyebrow">Creative Production House</div>
+<h1>WE CREATE<br><span class="gold">YOUR VISION.</span></h1>
+<p>Photography, cinematic video, drone coverage, editing and complete visual storytelling — all in one creative studio.</p>
+<a class="btn" href="#contact">Book a Project</a><a class="btn outline" href="#services">Explore Services</a>
 </div></div>
-<div class="wrap nav">
-<a class="brand" href="#home"><img src="logo.svg" alt="KI-YO Studio logo"><span>KI-YO STUDIO</span></a>
-<button class="menu" onclick="document.querySelector('.links').classList.toggle('open')">MENU ☰</button>
-<nav class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-content"><div class="eyebrow">Independent Film & Creative Studio</div>
-<h1>STORIES THAT<br><span class="gold">MOVE</span> YOU.</h1>
-<p>From powerful films to polished edits, KI-YO Studio transforms creative ideas into cinematic stories worth remembering.</p>
-<a class="btn primary" href="#work">Explore Our Work</a><a class="btn" href="#contact">Start a Project</a>
+
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">Who We Are</div><h2>Stories deserve to be seen.</h2>
+<p>KI-YO Studio is a creative space for photography, video production and digital content. We help turn ideas, events and moments into memorable visuals.</p>
+<p>Tell us what you are planning. We can discuss the right shoot, editing style and production setup for your project.</p></div>
+<img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=85" alt="Film production camera setup">
 </div></section>
-<section id="about"><div class="wrap about"><div class="about-img" role="img" aria-label="Professional video camera on film set"></div><div class="copy"><div class="eyebrow">Who We Are</div><h2>Creative vision.<br><span class="gold">Cinematic impact.</span></h2><p>KI-YO Studio is a film production and video editing studio built around visual storytelling. We bring ideas to life with thoughtful production, creative direction and polished post-production.</p><p>Every project deserves care, creativity and a story that connects with its audience.</p><a class="btn" href="#contact">Work With Us</a></div></div></section>
-<section class="services" id="services"><div class="wrap"><div class="head"><div class="eyebrow">What We Do</div><h2>Our <span class="gold">Services</span></h2><p>End-to-end creative support, from the first idea to the final frame.</p></div><div class="cards">
-<article class="card"><small>01 / PRODUCTION</small><h3>Film Production</h3><p>Concepts, scripts, direction and on-location shooting for short films, stories and creative projects.</p></article>
-<article class="card"><small>02 / POST-PRODUCTION</small><h3>Video Editing</h3><p>Professional editing, colour grading, sound design and cinematic finishing for a polished final cut.</p></article>
-<article class="card"><small>03 / CREATIVE MEDIA</small><h3>Promotional Videos</h3><p>Engaging visual content for artists, brands, events and online platforms.</p></article>
+
+<section id="services" class="band"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What We Do</div><h2>Our Services</h2><p>Creative services for individuals, brands, events and filmmakers.</p></div>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=800&q=80" alt="Photo editing"><div class="pad"><h3>Photo Editing</h3><p>Retouching, colour correction, wedding edits, portraits, product photos and creative designs.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="Video editing"><div class="pad"><h3>Video Editing</h3><p>Film edits, music videos, reels, shorts, event highlights, transitions and colour grading.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=800&q=80" alt="Drone"><div class="pad"><h3>Drone Shoot</h3><p>Aerial visuals for events, weddings, properties, travel films and cinematic projects.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="Photography camera"><div class="pad"><h3>Photography</h3><p>Portrait, wedding, fashion, product, event and promotional photography.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="Film production"><div class="pad"><h3>Film Production</h3><p>Short films, documentaries, music videos, advertisements and creative storytelling.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=80" alt="Studio lighting"><div class="pad"><h3>Studio & Lighting</h3><p>Studio-style portraits, product setups, lighting and production support.</p></div></article>
 </div></div></section>
-<section id="work"><div class="wrap"><div class="head"><div class="eyebrow">Selected Creations</div><h2>Our <span class="gold">Projects</span></h2><p>Sample gallery — replace these images and titles with your own completed films and edits.</p></div><div class="projects">
-<div class="project"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Cinematic landscape"><b><small>Short Film</small>Untold Stories</b></div>
-<div class="project"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="Music performance"><b><small>Music Video</small>Sound & Vision</b></div>
-<div class="project"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=80" alt="Camera production"><b><small>Behind the Scenes</small>On Set</b></div>
+
+<section id="equipment"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Production Tools</div><h2>Equipment & Setup</h2><p>Explore the types of gear used in professional photo and video production. Ask us about current availability for your project.</p></div>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="Camera"><div class="pad"><h3>Cameras & Lenses</h3><p>Camera bodies, cinema cameras, lenses and accessories.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=800&q=80" alt="Drone"><div class="pad"><h3>Drones</h3><p>Aerial camera platforms and supporting accessories.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80" alt="Audio equipment" onerror="this.style.display='none'"><div class="pad"><h3>Audio & Microphones</h3><p>Wireless microphones, recording and sound accessories.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="Editing workstation"><div class="pad"><h3>Editing Workstation</h3><p>Computer, monitors, editing and colour-grading setup.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=80" alt="Camera stabilizer"><div class="pad"><h3>Tripods & Stabilizers</h3><p>Tripods, gimbals, rigs and camera support tools.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=80" alt="Lighting"><div class="pad"><h3>Lighting & Backdrops</h3><p>LED lights, softboxes, reflectors and studio backgrounds.</p></div></article>
+</div><p class="equipment-note">Equipment photos are illustrative examples, not a confirmed inventory or rental list. Contact us to confirm available gear.</p>
+</div></section>
+
+<section id="gallery" class="band"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Selected Visuals</div><h2>Creative Gallery</h2><p>Replace these sample photos with your own completed projects and portfolio videos.</p></div>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Wedding photography"><div class="pad"><h3>Wedding & Events</h3><p>Photography and highlight films.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Travel film"><div class="pad"><h3>Travel & Aerial</h3><p>Scenic and cinematic visuals.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=80" alt="Video production"><div class="pad"><h3>Film & Commercial</h3><p>Brand films and creative production.</p></div></article>
 </div></div></section>
-<section class="cta"><div class="wrap"><div class="head"><div class="eyebrow">Have a story to tell?</div><h2>Let's create something <span class="gold">unforgettable.</span></h2><p>Tell us about your idea. Let's bring it to the screen.</p></div><a class="btn primary" href="#contact">Contact KI-YO Studio</a></div></section>
-<section id="contact"><div class="wrap"><div class="head"><div class="eyebrow">Get In Touch</div><h2>Let's start a <span class="gold">conversation.</span></h2></div><div class="contact">
-<div><p style="color:var(--muted)">For film production, video editing, collaborations and project enquiries, contact KI-YO Studio.</p>
-<div class="detail"><small>WhatsApp / Phone</small><a href="https://wa.me/9779823667891">+977 982-3667891</a><br><a href="https://wa.me/9779713167267">+977 9713167267</a></div>
-<div class="detail"><small>Email</small><a href="mailto:kiyostudio6767@gmail.com">kiyostudio6767@gmail.com</a></div>
-<div class="detail"><small>Location</small>Kathmandu, Nepal</div>
-<div class="socials"><a href="https://www.instagram.com/abishek_ydv_175/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/search/top?q=Abishek%20Yadav" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/results?search_query=AKTech2007" target="_blank" rel="noopener">YouTube</a></div>
-</div>
-<form id="contactForm"><input id="name" required placeholder="Your name"><input id="email" type="email" required placeholder="Your email"><input id="project" placeholder="Project type"><textarea id="message" required placeholder="Tell us about your project..."></textarea><button class="btn primary" type="submit">Send via WhatsApp</button></form>
-</div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Let's Work Together</div><h2>Contact KI-YO Studio</h2><p>Send your project details by email or WhatsApp. We will get back to you.</p></div>
+<div class="contact-grid">
+<div class="contact-box"><h3 class="gold">Send an enquiry</h3>
+<form id="enquiry">
+<label for="name">Your name</label><input id="name" required placeholder="Enter your name">
+<label for="email">Your email</label><input id="email" type="email" required placeholder="you@example.com">
+<label for="phone">Phone / WhatsApp</label><input id="phone" placeholder="Your contact number">
+<label for="service">Service needed</label><select id="service"><option>Photo Editing</option><option>Video Editing</option><option>Drone Shoot</option><option>Photography</option><option>Film Production</option><option>Equipment enquiry</option><option>Other</option></select>
+<label for="message">Project details</label><textarea id="message" required placeholder="Tell us about your project..."></textarea>
+<button class="btn" type="submit">Send via WhatsApp</button>
+<p class="small">This button opens WhatsApp with your message ready to send. It does not send automatically.</p>
+</form></div>
+<div class="contact-box"><h3 class="gold">Reach us directly</h3>
+<p><strong>Email:</strong> <a href="mailto:kiyostudio6767@gmail.com">kiyostudio6767@gmail.com</a></p>
+<p><strong>WhatsApp 1:</strong> <a href="https://wa.me/9779823667891">+977 982-3667891</a></p>
+<p><strong>WhatsApp 2:</strong> <a href="https://wa.me/9779713167267">+977 971-3167267</a></p>
+<p><strong>Instagram:</strong> <a href="https://instagram.com/abishek_ydv_175">@abishek_ydv_175</a></p>
+<p><strong>Facebook:</strong> Abishek Yadav</p><p><strong>YouTube:</strong> AKTech2007</p>
+<a class="btn outline" href="mailto:kiyostudio6767@gmail.com?subject=KI-YO%20Studio%20Enquiry">Email Us</a>
+</div></div></div></section>
 </main>
-<footer><div class="wrap foot"><strong>KI-YO STUDIO</strong><span>Create • Capture • Inspire</span><span>© <span id="year"></span> KI-YO Studio. All rights reserved.</span></div></footer>
+<footer><div class="wrap">© <span id="year"></span> KI-YO Studio. All rights reserved. <span class="gold">Create • Capture • Inspire</span></div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
-document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const msg=`Hello KI-YO Studio!%0AName: ${encodeURIComponent(document.getElementById('name').value)}%0AEmail: ${encodeURIComponent(document.getElementById('email').value)}%0AProject: ${encodeURIComponent(document.getElementById('project').value)}%0AMessage: ${encodeURIComponent(document.getElementById('message').value)}`;window.open('https://wa.me/9779823667891?text='+msg,'_blank');});
+document.getElementById('enquiry').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const email=document.getElementById('email').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const service=document.getElementById('service').value;
+ const message=document.getElementById('message').value.trim();
+ const body=`KI-YO Studio Enquiry%0AName: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0ADetails: ${encodeURIComponent(message)}`;
+ window.open('https://wa.me/9779823667891?text='+body,'_blank');
+});
 </script>
 </body></html>
