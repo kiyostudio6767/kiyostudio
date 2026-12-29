@@ -1,18 +1,16 @@
-KI-YO STUDIO WEBSITE UPDATE
+KI-YO STUDIO — LOCAL PHOTO WEBSITE PACKAGE
 
-1. Open your GitHub repository: https://github.com/kiyostudio6767/kiyostudio
-2. Choose Add file > Upload files.
-3. Upload index.html from this folder to the repository root.
-4. Commit changes. If GitHub asks to replace the existing index.html, confirm the replacement.
-5. Keep your existing logo.svg if you want to continue using it. This version currently uses a text logo.
-6. Wait a few minutes, then visit https://kiyostudio6767.github.io/kiyostudio/
+This version bundles its images inside the images/ folder. The website does not rely on external image-hosting URLs for its displayed portfolio pictures.
 
-CONTACT FORM:
-The form opens WhatsApp with the visitor's details filled in. The visitor must press Send in WhatsApp.
-The Email Us link opens the visitor's email app. To receive website form submissions directly in your Gmail inbox,
-a form backend/service (for example FormSubmit) must be activated and verified. This static GitHub Pages version
-does not automatically send form submissions to Gmail.
+UPLOAD:
+1. Extract this ZIP on your computer.
+2. Open the extracted kiyo-studio-local-photos folder.
+3. In your existing GitHub repository, upload BOTH:
+   - index.html
+   - the complete images folder
+4. Commit the changes to the main branch.
+5. Wait for GitHub Pages to publish, then hard-refresh the website (Ctrl + Shift + R).
 
-IMAGES:
-The website currently uses sample online images. Replace them with your own real work/equipment photos before
-public promotion. Equipment cards are illustrative examples and do not claim that every item is owned or rented.
+IMPORTANT:
+These are generated visual sample images with KI-YO STUDIO watermarks, not real client photographs. Replace them with your own original work before presenting them as actual completed client projects.
+The WhatsApp enquiry form opens a pre-filled message; the visitor still needs to press Send.
