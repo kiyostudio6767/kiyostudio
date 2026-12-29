@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KI-YO Studio — Film Production and Video Editing in Nepal.">
+<meta name="theme-color" content="#090909">
+<title>KI-YO Studio | Film Production & Video Editing</title>
+<style>
+:root{--bg:#080808;--gold:#d8ad55;--gold2:#f4d58e;--muted:#b8b1a5;--panel:#131313}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f8f5ee;font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080808ed;border-bottom:1px solid #3a2d17;backdrop-filter:blur(12px)}
+.top{font-size:12px;color:#ddd;border-bottom:1px solid #302719}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}.top a:hover,.links a:hover{color:var(--gold)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;font-size:22px}.brand img{width:48px;height:48px}.brand span{color:var(--gold)}.links{display:flex;gap:26px;font-size:12px;text-transform:uppercase;letter-spacing:1px}.menu{display:none;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px}
+.hero{min-height:640px;display:flex;align-items:center;background:linear-gradient(90deg,#050505f2 0%,#050505b8 48%,#05050545 100%),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{padding:95px 0;max-width:720px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}.hero h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-3px;margin:18px 0}.gold{color:var(--gold)}.hero p{font-size:18px;color:#ddd6c9;max-width:570px}.btn{display:inline-block;padding:14px 23px;border:1px solid var(--gold);font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:bold;margin:12px 10px 0 0}.btn.primary{background:var(--gold);color:#100d07}.btn:hover{background:var(--gold2);color:#111}
+section{padding:88px 0}.head{max-width:660px;margin-bottom:38px}.head h2{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:10px 0}.head p,.copy p{color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-img{min-height:350px;background:url('https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1100&q=85') center/cover;border:1px solid #4b3a1b}.services{background:#101010}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:28px;background:var(--panel);border:1px solid #332a1b}.card small{color:var(--gold);letter-spacing:2px}.card h3{font-size:22px;margin:16px 0 8px}.card p{color:var(--muted);font-size:14px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{height:260px;position:relative;overflow:hidden}.project img{width:100%;height:100%;object-fit:cover;filter:brightness(.7);transition:.3s}.project:hover img{transform:scale(1.06);filter:brightness(.95)}.project b{position:absolute;left:18px;bottom:16px}.project b small{display:block;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
+.cta{text-align:center;background:linear-gradient(#000b,#000c),url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1800&q=85') center/cover}.cta .head{margin:0 auto 22px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:45px}.detail{margin:20px 0}.detail small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:2px}.socials{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}.socials a{border:1px solid #514126;padding:9px 13px;font-size:13px}.socials a:hover{border-color:var(--gold);color:var(--gold)}
+form{display:grid;gap:12px}input,textarea{background:#141414;border:1px solid #413520;color:#fff;padding:14px;font:inherit;width:100%}textarea{min-height:125px}button{cursor:pointer}
+footer{border-top:1px solid #352b1b;padding:25px 0;color:#aaa;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:var(--gold);letter-spacing:2px}
+@media(max-width:760px){.top .wrap{justify-content:center}.menu{display:block}.links{display:none;position:absolute;top:110px;left:0;right:0;background:#080808;padding:22px 5%;flex-direction:column}.links.open{display:flex}.about,.contact{grid-template-columns:1fr}.cards,.projects{grid-template-columns:1fr}.hero{min-height:560px}.hero-content{padding:70px 0}.project{height:230px}section{padding:68px 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><div class="wrap">
+<span>☎ <a href="tel:+9779823667891">+977 982-3667891</a> &nbsp;|&nbsp; <a href="tel:+9779713167267">+977 9713167267</a></span>
+<span>✉ <a href="mailto:kiyostudio6767@gmail.com">kiyostudio6767@gmail.com</a></span>
+</div></div>
+<div class="wrap nav">
+<a class="brand" href="#home"><img src="logo.svg" alt="KI-YO Studio logo"><span>KI-YO STUDIO</span></a>
+<button class="menu" onclick="document.querySelector('.links').classList.toggle('open')">MENU ☰</button>
+<nav class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content"><div class="eyebrow">Independent Film & Creative Studio</div>
+<h1>STORIES THAT<br><span class="gold">MOVE</span> YOU.</h1>
+<p>From powerful films to polished edits, KI-YO Studio transforms creative ideas into cinematic stories worth remembering.</p>
+<a class="btn primary" href="#work">Explore Our Work</a><a class="btn" href="#contact">Start a Project</a>
+</div></section>
+<section id="about"><div class="wrap about"><div class="about-img" role="img" aria-label="Professional video camera on film set"></div><div class="copy"><div class="eyebrow">Who We Are</div><h2>Creative vision.<br><span class="gold">Cinematic impact.</span></h2><p>KI-YO Studio is a film production and video editing studio built around visual storytelling. We bring ideas to life with thoughtful production, creative direction and polished post-production.</p><p>Every project deserves care, creativity and a story that connects with its audience.</p><a class="btn" href="#contact">Work With Us</a></div></div></section>
+<section class="services" id="services"><div class="wrap"><div class="head"><div class="eyebrow">What We Do</div><h2>Our <span class="gold">Services</span></h2><p>End-to-end creative support, from the first idea to the final frame.</p></div><div class="cards">
+<article class="card"><small>01 / PRODUCTION</small><h3>Film Production</h3><p>Concepts, scripts, direction and on-location shooting for short films, stories and creative projects.</p></article>
+<article class="card"><small>02 / POST-PRODUCTION</small><h3>Video Editing</h3><p>Professional editing, colour grading, sound design and cinematic finishing for a polished final cut.</p></article>
+<article class="card"><small>03 / CREATIVE MEDIA</small><h3>Promotional Videos</h3><p>Engaging visual content for artists, brands, events and online platforms.</p></article>
+</div></div></section>
+<section id="work"><div class="wrap"><div class="head"><div class="eyebrow">Selected Creations</div><h2>Our <span class="gold">Projects</span></h2><p>Sample gallery — replace these images and titles with your own completed films and edits.</p></div><div class="projects">
+<div class="project"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Cinematic landscape"><b><small>Short Film</small>Untold Stories</b></div>
+<div class="project"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="Music performance"><b><small>Music Video</small>Sound & Vision</b></div>
+<div class="project"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=80" alt="Camera production"><b><small>Behind the Scenes</small>On Set</b></div>
+</div></div></section>
+<section class="cta"><div class="wrap"><div class="head"><div class="eyebrow">Have a story to tell?</div><h2>Let's create something <span class="gold">unforgettable.</span></h2><p>Tell us about your idea. Let's bring it to the screen.</p></div><a class="btn primary" href="#contact">Contact KI-YO Studio</a></div></section>
+<section id="contact"><div class="wrap"><div class="head"><div class="eyebrow">Get In Touch</div><h2>Let's start a <span class="gold">conversation.</span></h2></div><div class="contact">
+<div><p style="color:var(--muted)">For film production, video editing, collaborations and project enquiries, contact KI-YO Studio.</p>
+<div class="detail"><small>WhatsApp / Phone</small><a href="https://wa.me/9779823667891">+977 982-3667891</a><br><a href="https://wa.me/9779713167267">+977 9713167267</a></div>
+<div class="detail"><small>Email</small><a href="mailto:kiyostudio6767@gmail.com">kiyostudio6767@gmail.com</a></div>
+<div class="detail"><small>Location</small>Kathmandu, Nepal</div>
+<div class="socials"><a href="https://www.instagram.com/abishek_ydv_175/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/search/top?q=Abishek%20Yadav" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/results?search_query=AKTech2007" target="_blank" rel="noopener">YouTube</a></div>
+</div>
+<form id="contactForm"><input id="name" required placeholder="Your name"><input id="email" type="email" required placeholder="Your email"><input id="project" placeholder="Project type"><textarea id="message" required placeholder="Tell us about your project..."></textarea><button class="btn primary" type="submit">Send via WhatsApp</button></form>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>KI-YO STUDIO</strong><span>Create • Capture • Inspire</span><span>© <span id="year"></span> KI-YO Studio. All rights reserved.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
+document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const msg=`Hello KI-YO Studio!%0AName: ${encodeURIComponent(document.getElementById('name').value)}%0AEmail: ${encodeURIComponent(document.getElementById('email').value)}%0AProject: ${encodeURIComponent(document.getElementById('project').value)}%0AMessage: ${encodeURIComponent(document.getElementById('message').value)}`;window.open('https://wa.me/9779823667891?text='+msg,'_blank');});
+</script>
+</body></html>
